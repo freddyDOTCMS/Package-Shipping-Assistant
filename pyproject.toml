@@ -1,0 +1,12 @@
+[project]
+name = "package-shipping-assintant"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "dateparser>=1.2.2",
+    "gradio>=5.44.1",
+    "openai>=1.102.0",
+    "python-dateutil>=2.9.0.post0",
+]
