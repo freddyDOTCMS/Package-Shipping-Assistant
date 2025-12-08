@@ -155,6 +155,6 @@ tools = [
     {"type": "function", "function": route_allowed_function},
     {"type": "function", "function": calculate_price_function},
     {"type": "function", "function": tracking_function},
-    {"type": "function", "function": get_estimated_arrival_date},
-    {"type": "function", "function": book_pick_from_home}
+    #{"type": "function", "function": get_estimated_arrival_date},
+    #{"type": "function", "function": book_pick_from_home}
 ]
